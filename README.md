@@ -67,78 +67,78 @@ The global Mobile Business Intelligence (BI) market is estimated at **$23.1B–$
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars descending.*
+*Sorted by GitHub_Stars descending.*
 
-- **[D3.js (`d3/d3`)](https://github.com/d3/d3)** [![GitHub stars](https://img.shields.io/github/stars/d3/d3?style=social&color=white)](https://github.com/d3/d3/stargazers)  
+- **[D3.js (`d3/d3`)](https://github.com/d3/d3)** [![GitHub_Stars](https://img.shields.io/github/stars/d3/d3?style=social&color=white)](https://github.com/d3/d3/stargazers)  
   Bespoke, interactive touch-enabled mobile data visualizations and custom SVG/Canvas charts.
 
-- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Open-source operational and business analytics dashboard platform with mobile-responsive views and official mobile companion support over SQL and time-series stores.
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-ready open-source data exploration and visualization platform with mobile-friendly responsive grid dashboards, 40+ chart types, and SQL Lab.
 
-- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
+- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
   Powerful open-source charting and data visualization library with touch-friendly mobile gestures, responsive layouts, and WebGL rendering.
 
-- **[Chart.js (`chartjs/Chart.js`)](https://github.com/chartjs/Chart.js)** [![GitHub stars](https://img.shields.io/github/stars/chartjs/Chart.js?style=social&color=white)](https://github.com/chartjs/Chart.js/stargazers)  
+- **[Chart.js (`chartjs/Chart.js`)](https://github.com/chartjs/Chart.js)** [![GitHub_Stars](https://img.shields.io/github/stars/chartjs/Chart.js?style=social&color=white)](https://github.com/chartjs/Chart.js/stargazers)  
   Simple yet flexible HTML5 Canvas charting library for responsive mobile web dashboards and PWAs.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative turning SQL databases into mobile-friendly smart spreadsheets, Kanban boards, galleries, and operational views.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Popular open-source BI and embedded analytics platform featuring mobile-responsive dashboards, interactive drill-through, subscriptions, and SQL/no-code query builders.
 
-- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Open-source Python framework for rapidly turning data scripts and Pandas/DuckDB queries into shareable, mobile-responsive interactive BI apps.
 
-- **[PostHog (`PostHog/posthog`)](https://github.com/PostHog/posthog)** [![GitHub stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers)  
+- **[PostHog (`PostHog/posthog`)](https://github.com/PostHog/posthog)** [![GitHub_Stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers)  
   Open-source product analytics, session replay, and mobile-friendly BI dashboard suite with native iOS/Android SDKs.
 
-- **[ToolJet (`ToolJet/ToolJet`)](https://github.com/ToolJet/ToolJet)** [![GitHub stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
+- **[ToolJet (`ToolJet/ToolJet`)](https://github.com/ToolJet/ToolJet)** [![GitHub_Stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
   Open-source low-code platform for building mobile-responsive internal BI dashboards and operational tools connected to SQL/NoSQL sources.
 
-- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Open-source internal app and BI dashboard builder with responsive mobile layouts and native database/API connectors.
 
-- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
+- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub_Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
   Lightweight open-source SQL query and visualization platform enabling teams to share mobile-friendly dashboards and threshold alerts across databases.
 
-- **[DataEase (`dataease/dataease`)](https://github.com/dataease/dataease)** [![GitHub stars](https://img.shields.io/github/stars/dataease/dataease?style=social&color=white)](https://github.com/dataease/dataease/stargazers)  
+- **[DataEase (`dataease/dataease`)](https://github.com/dataease/dataease)** [![GitHub_Stars](https://img.shields.io/github/stars/dataease/dataease?style=social&color=white)](https://github.com/dataease/dataease/stargazers)  
   Open-source drag-and-drop BI and data visualization tool featuring dedicated mobile layout design modes, templates, and multi-source connectors.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Universal open-source semantic layer and headless BI API powering sub-second caching, access control, and consistent metrics for custom mobile BI apps.
 
-- **[FL Chart (`imaNNeo/fl_chart`)](https://github.com/imaNNeo/fl_chart)** [![GitHub stars](https://img.shields.io/github/stars/imaNNeo/fl_chart?style=social&color=white)](https://github.com/imaNNeo/fl_chart/stargazers)  
+- **[FL Chart (`imaNNeo/fl_chart`)](https://github.com/imaNNeo/fl_chart)** [![GitHub_Stars](https://img.shields.io/github/stars/imaNNeo/fl_chart?style=social&color=white)](https://github.com/imaNNeo/fl_chart/stargazers)  
   Leading open-source Flutter charting library for building native iOS and Android mobile BI apps with interactive line, bar, pie, scatter, and radar charts.
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Open-source BI-as-code framework turning SQL and Markdown into fast, mobile-responsive static/SSR data apps backed by DuckDB WASM.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   Open-source Looker alternative built natively on dbt providing governed semantic metrics, mobile-accessible dashboards, and Slack/email scheduled deliveries.
 
-- **[Vizro (`mckinsey/vizro`)](https://github.com/mckinsey/vizro)** [![GitHub stars](https://img.shields.io/github/stars/mckinsey/vizro?style=social&color=white)](https://github.com/mckinsey/vizro/stargazers)  
+- **[Vizro (`mckinsey/vizro`)](https://github.com/mckinsey/vizro)** [![GitHub_Stars](https://img.shields.io/github/stars/mckinsey/vizro?style=social&color=white)](https://github.com/mckinsey/vizro/stargazers)  
   Open-source low-code Python toolkit built on Plotly and Dash for creating modular, responsive multi-page analytics dashboards with minimal code.
 
-- **[Observable Framework (`observablehq/framework`)](https://github.com/observablehq/framework)** [![GitHub stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
+- **[Observable Framework (`observablehq/framework`)](https://github.com/observablehq/framework)** [![GitHub_Stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
   Open-source static-site generator for building fast, reactive, mobile-friendly data apps and interactive reports using SQL, Python, R, and JavaScript.
 
-- **[Rill (`rilldata/rill`)](https://github.com/rilldata/rill)** [![GitHub stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers)  
+- **[Rill (`rilldata/rill`)](https://github.com/rilldata/rill)** [![GitHub_Stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers)  
   Fast operational BI and conversational analytics dashboards built on DuckDB and ClickHouse.
 
-- **[DuckDB-Wasm (`duckdb/duckdb-wasm`)](https://github.com/duckdb/duckdb-wasm)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb-wasm?style=social&color=white)](https://github.com/duckdb/duckdb-wasm/stargazers)  
+- **[DuckDB-Wasm (`duckdb/duckdb-wasm`)](https://github.com/duckdb/duckdb-wasm)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb-wasm?style=social&color=white)](https://github.com/duckdb/duckdb-wasm/stargazers)  
   Run local analytical SQL queries directly inside mobile browsers and PWAs offline.
 
-- **[Shaper (`taleshape-com/shaper`)](https://github.com/taleshape-com/shaper)** [![GitHub stars](https://img.shields.io/github/stars/taleshape-com/shaper?style=social&color=white)](https://github.com/taleshape-com/shaper/stargazers)  
+- **[Shaper (`taleshape-com/shaper`)](https://github.com/taleshape-com/shaper)** [![GitHub_Stars](https://img.shields.io/github/stars/taleshape-com/shaper?style=social&color=white)](https://github.com/taleshape-com/shaper/stargazers)  
   Minimal, SQL-first embeddable analytics dashboards powered by DuckDB.
 
-- **[Victory Native (`FormidableLabs/victory-native-xl`)](https://github.com/FormidableLabs/victory-native-xl)** [![GitHub stars](https://img.shields.io/github/stars/FormidableLabs/victory-native-xl?style=social&color=white)](https://github.com/FormidableLabs/victory-native-xl/stargazers)  
+- **[Victory Native (`FormidableLabs/victory-native-xl`)](https://github.com/FormidableLabs/victory-native-xl)** [![GitHub_Stars](https://img.shields.io/github/stars/FormidableLabs/victory-native-xl?style=social&color=white)](https://github.com/FormidableLabs/victory-native-xl/stargazers)  
   High-performance React Native charting and data visualization library powered by Skia and Reanimated for smooth 60fps mobile analytics dashboards.
 
-- **[Frappe Insights (`frappe/insights`)](https://github.com/frappe/insights)** [![GitHub stars](https://img.shields.io/github/stars/frappe/insights?style=social&color=white)](https://github.com/frappe/insights/stargazers)  
+- **[Frappe Insights (`frappe/insights`)](https://github.com/frappe/insights)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/insights?style=social&color=white)](https://github.com/frappe/insights/stargazers)  
   100% open-source business intelligence and visual query builder designed for non-technical and technical users with mobile-responsive reporting.
 
 **Frameworks for building custom systems**: Combine **Metabase / Apache Superset / Lightdash** (for self-hosted BI) with **Cube** (for semantic metrics and caching), **DuckDB / ClickHouse**, and **FL Chart / Victory Native** for bespoke native iOS and Android BI apps.
